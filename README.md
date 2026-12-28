@@ -2,7 +2,7 @@
 
 Nudge Instagram Explore and Reels recommendations toward a topic using topic packs and a browser MCP session. While it runs you could also just see it happen like watching a TV channel of curated content :)
 
-Curation is very _hand wavy_ and opinionanted in that it is not meant to be a judgement on the channels and handles themselves. The primary goal is to _re-seed_ the recommendation engine. Then Instagram itself can take over and recommend more of such content to you. 
+Curation is very _hand wavy_ and opinionated in that it is not meant to be a judgement on the channels and handles themselves (not top lists). The goal is to _re-seed_ the recommendation engine. Then Instagram itself can take over and recommend more of such content to you. 
 
 ## Setup
 
