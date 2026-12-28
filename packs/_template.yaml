@@ -1,0 +1,27 @@
+schema_version: 1
+name: Example Persona
+language: en
+format_preference: reels
+description: One-line summary of the feed this pack targets.
+include:
+  - Concrete topic, craft, or format you want more of
+exclude:
+  # Organic noise only; reset does not clear sponsored posts.
+  - Organic noise categories to skip
+youtube:
+  channels: []
+  # Channel entry format:
+  # - name: "Channel Name"
+  #   url: "https://www.youtube.com/@handle"
+  #   source_repo: "owner/repo"
+  #   note: "What this channel covers."
+instagram:
+  search_queries:
+    - "example search query"
+  hashtags:
+    - exampletag
+  handles: []
+  # Handle entry format:
+  # - handle: "@example_handle"
+  #   last_verified: "2026-12-27"
+  #   note: "What this account posts and why it belongs in this pack."

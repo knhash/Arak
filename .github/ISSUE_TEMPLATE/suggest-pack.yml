@@ -1,0 +1,33 @@
+name: Suggest a pack or handle
+description: Propose a new topic pack or Instagram handle without editing YAML.
+title: "[Pack] "
+labels: ["pack-suggestion"]
+body:
+  - type: input
+    id: pack
+    attributes:
+      label: Pack name
+      description: Existing pack slug (e.g., woodworking) or proposed new pack name.
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Scope (include / exclude)
+      description: What belongs in this pack and what organic noise should be excluded (do not list ads).
+    validations:
+      required: true
+  - type: textarea
+    id: handles
+    attributes:
+      label: Suggested Instagram handles or hashtags
+      description: One per line with a short note explaining what each account posts. No self-promotion, client, or affiliate accounts.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: None of these are my own account, a client's account, or affiliate/promotional accounts.
+          required: true

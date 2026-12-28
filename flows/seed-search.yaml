@@ -1,0 +1,13 @@
+schema_version: 1
+name: seed-search
+description: Open 2-3 search queries or hashtags from the pack, screen metadata-first, and dwell/like matching items.
+max_items_inspected: 40
+max_likes: 12
+max_queries: 3
+max_duration_seconds: 1200
+max_consecutive_errors: 3
+dwell_seconds_match: [8, 20]
+dwell_seconds_skip: [3, 6]
+allow_not_interested: false
+stop_on_checkpoint: true
+verify_video_playback: true

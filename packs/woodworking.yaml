@@ -1,0 +1,117 @@
+schema_version: 1
+name: Woodworking
+language: en
+format_preference: reels
+description: Hand-tool joinery, furniture making, woodturning, luthiery, and shop builds.
+include:
+  - hand-tool joinery (dovetails, mortise and tenon, hand planes)
+  - furniture design, finish carpentry, and step-by-step woodshop builds
+  - woodturning, luthiery, finishing techniques, and tool sharpening
+exclude:
+  - epoxy river table gimmick videos
+  - rage-bait DIY hacks and unsafe tool stunts
+  - meme reposts and tool affiliate roundups
+youtube:
+  channels:
+    - name: "Matthias Wandel"
+      url: "https://www.youtube.com/c/Matthiaswandel/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Woodworking jigs, machines, and shop builds."
+    - name: "Fix This Build That"
+      url: "https://www.youtube.com/c/Fixthisbuildthat/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Woodworking and DIY shop projects."
+    - name: "Insider Carpentry"
+      url: "https://www.youtube.com/c/InsiderCarpentry/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Finish carpentry techniques and trim work."
+    - name: "Tips from a Shipwright"
+      url: "https://www.youtube.com/c/TipsfromaShipwrightvideos/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Traditional wooden boatbuilding."
+    - name: "EngelsCoachShop"
+      url: "https://www.youtube.com/c/EngelsCoachShop1/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Wheelwright and traditional woodworking."
+    - name: "The Luminary Shoppe"
+      url: "https://www.youtube.com/c/TheLuminaryShoppe/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Workshop builds and craft."
+instagram:
+  search_queries:
+    - "hand tool woodworking joinery"
+    - "furniture making build"
+    - "hand plane sharpening"
+    - "traditional japanese joinery"
+    - "woodturning bowl lathe"
+    - "luthier guitar build"
+  hashtags:
+    - handtoolwoodworking
+    - finewoodworking
+    - joinery
+    - furnituremaker
+    - woodturning
+    - luthier
+    - japanesejoinery
+    - cabinetmaking
+  handles:
+    - handle: "@fixthisbuildthat"
+      last_verified: "2026-12-27"
+      note: "Shares practical shop furniture builds, plans, and jig walkthroughs."
+    - handle: "@insider_carpentry"
+      last_verified: "2026-12-27"
+      note: "Demonstrates finish carpentry, trim installation, and site techniques."
+    - handle: "@paulsellerswoodwork"
+      last_verified: "2026-12-27"
+      note: "Teaches traditional hand-tool joinery, sharpening, and benchwork."
+    - handle: "@rexkrueger"
+      last_verified: "2026-12-27"
+      note: "Covers affordable hand-tool woodworking and beginner bench builds."
+    - handle: "@jkatzmoses"
+      last_verified: "2026-12-27"
+      note: "Posts dovetail joinery jigs, shop tests, and furniture-making tips."
+    - handle: "@foureyesfurniture"
+      last_verified: "2026-12-27"
+      note: "Documents mid-century modern furniture design and casework builds."
+    - handle: "@bourbonmoth"
+      last_verified: "2026-12-27"
+      note: "Shares shop builds, cabinetry techniques, and humorous woodworking projects."
+    - handle: "@mattestlea"
+      last_verified: "2026-12-27"
+      note: "Teaches fine woodworking joinery, tool setup, and furniture craft."
+    - handle: "@frank.howarth"
+      last_verified: "2026-12-27"
+      note: "Documents architectural woodturning, segmented vessels, and shop projects."
+    - handle: "@tothtoth"
+      last_verified: "2026-12-27"
+      note: "Shares sculptural woodturning and modern bent-wood furniture builds."
+    - handle: "@woodbywright"
+      last_verified: "2026-12-27"
+      note: "Covers hand-plane restoration, sharpening, and traditional hand-tool craft."
+    - handle: "@glennlucaswoodturning"
+      last_verified: "2026-12-27"
+      note: "Demonstrates Irish bowl turning, gouge sharpening, and lathe technique."
+    - handle: "@crimsonguitars"
+      last_verified: "2026-12-27"
+      note: "Documents electric guitar luthiery, carving, and finishing workflows."
+    - handle: "@ishitani_furniture"
+      last_verified: "2026-12-27"
+      note: "Shares quiet, detailed Japanese cabinetmaking and chair builds."
+    - handle: "@dorianbracht"
+      last_verified: "2026-12-27"
+      note: "Demonstrates complex traditional Japanese and European timber joinery."
+    - handle: "@stumpynubs"
+      last_verified: "2026-12-27"
+      note: "Posts tool maintenance, shop safety, and woodworking technique explainers."
+    - handle: "@dylaniwakuni"
+      last_verified: "2026-12-27"
+      note: "Documents Japanese carpentry, hand planes, and traditional joint fitting."
+    - handle: "@woodandshop"
+      last_verified: "2026-12-27"
+      note: "Shares traditional woodworking school classes and hand-tool comparisons."
+    - handle: "@finewoodworkingmagazine"
+      last_verified: "2026-12-27"
+      note: "Publishes fine furniture techniques, joinery articles, and shop tips."
+    - handle: "@lostartpress"
+      last_verified: "2026-12-27"
+      note: "Shares hand-tool woodworking books, chairmaking, and historical craft."

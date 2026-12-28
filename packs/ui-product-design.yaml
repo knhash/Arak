@@ -1,0 +1,40 @@
+schema_version: 1
+name: UI, Product & No-Code Design
+language: en
+format_preference: mixed
+description: Interface design, design systems, prototyping tools, and visual web-building workflows.
+include:
+  - UI/UX design systems, component architecture, and accessibility craft
+  - interactive prototyping, motion design, and responsive layout teardowns
+  - practical Webflow, Framer, and Figma workflow walkthroughs
+exclude:
+  - generic template marketplace spam and affiliate roundups
+  - engagement bait, meme reposts, and low-effort carousel clichés
+youtube:
+  # Intentionally empty until verified UI/product design channels are added.
+  channels: []
+instagram:
+  search_queries:
+    - "design systems figma components"
+    - "UI UX case study teardown"
+    - "interactive prototyping motion design"
+    - "webflow framer build tutorial"
+  hashtags:
+    - productdesign
+    - designsystems
+    - figmacommunity
+    - uiuxdesign
+    - interactiondesign
+  handles:
+    - handle: "@figma"
+      last_verified: "2026-12-27"
+      note: "Shares design system features, prototyping workflows, and community talks."
+    - handle: "@framer"
+      last_verified: "2026-12-27"
+      note: "Posts interactive web design showcases, layout transitions, and site builds."
+    - handle: "@webflow"
+      last_verified: "2026-12-27"
+      note: "Covers visual web building, responsive CMS layouts, and design showcases."
+    - handle: "@flux.academy"
+      last_verified: "2026-12-27"
+      note: "Teaches web design principles, typography, layout, and client-ready UI craft."

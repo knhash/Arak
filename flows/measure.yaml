@@ -1,0 +1,12 @@
+schema_version: 1
+name: measure
+description: Read-only baseline/post-run sampling pass. Records how many Explore/Reels items match include vs exclude without liking anything.
+max_items_inspected: 20
+max_likes: 0
+max_duration_seconds: 600
+max_consecutive_errors: 3
+dwell_seconds_match: [2, 4]
+dwell_seconds_skip: [2, 4]
+allow_not_interested: false
+stop_on_checkpoint: true
+verify_video_playback: false

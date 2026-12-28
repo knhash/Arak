@@ -1,0 +1,99 @@
+schema_version: 1
+name: Makers, Machining & Craft
+language: en
+format_preference: reels
+description: Home-shop machining, blacksmithing, ceramics, prop making, and inventive maker engineering.
+include:
+  - manual machining, lathe and mill work, and precision fabrication
+  - blacksmithing, metalworking, clockmaking, and traditional craft
+  - ceramics, wheel-throwing, prop making, and functional engineering builds
+exclude:
+  - rage-bait DIY hacks and unsafe tool stunts
+  - meme reposts and tool affiliate roundups
+youtube:
+  channels:
+    - name: "Clickspring"
+      url: "https://www.youtube.com/c/Clickspring/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Clockmaking and precision machining."
+    - name: "This Old Tony"
+      url: "https://www.youtube.com/c/ThisOldTony/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Home-shop machining and fabrication."
+    - name: "Blondihacks"
+      url: "https://www.youtube.com/c/Blondihacks/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Beginner-to-intermediate machining projects."
+    - name: "Essential Craftsman"
+      url: "https://www.youtube.com/c/essentialcraftsman/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Construction, blacksmithing, and traditional craft."
+    - name: "Simone Giertz"
+      url: "https://www.youtube.com/c/simonegiertz/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Maker engineering and inventive builds."
+    - name: "StuffMadeHere"
+      url: "https://www.youtube.com/c/StuffMadeHere/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Custom engineering and fabrication builds."
+    - name: "Tested"
+      url: "https://www.youtube.com/user/testedcom"
+      source_repo: "gendotnew/youtube"
+      note: "One-day builds, prop making, and workshop craft."
+    - name: "Hsinchuen Lin"
+      url: "https://www.youtube.com/c/hsinchuen/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Ceramics and wheel-throwing craft."
+    - name: "Peter Brown"
+      url: "https://www.youtube.com/c/kludge1977/videos"
+      source_repo: "PrejudiceNeutrino/YouTube_Channels"
+      note: "Experimental resin casting and mixed-media workshop builds."
+instagram:
+  search_queries:
+    - "manual machining lathe"
+    - "blacksmithing forging process"
+    - "wheel throwing ceramics pottery"
+    - "clockmaking precision machining"
+    - "custom maker engineering build"
+  hashtags:
+    - manualmachining
+    - machinist
+    - blacksmithing
+    - metalworking
+    - wheelthrownpottery
+    - propmaking
+    - clockmaking
+  handles:
+    - handle: "@essentialcraftsman"
+      last_verified: "2026-12-27"
+      note: "Shares construction, blacksmithing, and traditional trades instruction."
+    - handle: "@alecsteele"
+      last_verified: "2026-12-27"
+      note: "Documents bladesmithing, forging, and heavy blacksmith shop builds."
+    - handle: "@inheritancemachining"
+      last_verified: "2026-12-27"
+      note: "Posts manual lathe, mill, and heirloom machine-shop rebuilds."
+    - handle: "@simonegiertz"
+      last_verified: "2026-12-27"
+      note: "Shares inventive hardware prototypes and hands-on product design builds."
+    - handle: "@stuffmadehere"
+      last_verified: "2026-12-27"
+      note: "Documents custom robotics, fabrication, and mechanical engineering projects."
+    - handle: "@testedcom"
+      last_verified: "2026-12-27"
+      note: "Covers one-day builds, prop fabrication, and model-making workshops."
+    - handle: "@therealadamsavage"
+      last_verified: "2026-12-27"
+      note: "Posts shop organization, prop builds, and practical fabrication walkthroughs."
+    - handle: "@hsinchuenlin"
+      last_verified: "2026-12-27"
+      note: "Demonstrates precision wheel-throwing and stoneware pottery technique."
+    - handle: "@peterbrownwastaken"
+      last_verified: "2026-12-27"
+      note: "Shares experimental resin casting and mixed-media shop projects."
+    - handle: "@markrober"
+      last_verified: "2026-12-27"
+      note: "Documents large-scale mechanical engineering builds, prototyping, and hardware tests."
+    - handle: "@bostondynamicsofficial"
+      last_verified: "2026-12-27"
+      note: "Shows bipedal and quadruped robotics hardware, actuators, and locomotion tests."
